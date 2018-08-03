@@ -4,7 +4,7 @@ A sporting competition. Generally defined as a contest that generally ends with 
 
 Examples would be the 2018 FIFA World Cup, the 2002 Davis Cup or the ...
 
-Olympics would be defined as `...`
+Olympics could be defined as a sports event with child sportsEvents for each sport...
 
 ## Properties
 
