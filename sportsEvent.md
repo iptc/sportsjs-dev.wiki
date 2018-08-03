@@ -10,11 +10,11 @@ Olympics would be defined as `...`
 
 * `eventMetadata` - Background information about a game. Where, when, and what the event is.
 * `eventStats` - Stats applying to the game as a whole. Initially designed for motor-racing, but potentially applicable to many sports.
-* `teams` - a set of [`team`](team.md)s.
-* `players` - a set of [`player`](player.md)s.
+* `teams` - a set of [`team`]s.
+* `players` - a set of [`player`]s.
 * `wageringStats` -
 * `officials` -
 * `actions` - Single element that can hold multiple `eventAction` elements
 * `highlights` -
-* `awards` - a set of [`award`](award.md)s.
+* `awards` - a set of [`award`]s.
 * `sportsEvents` - For sports-events that are subevents of another event."
