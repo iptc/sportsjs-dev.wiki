@@ -1,4 +1,4 @@
-# [[SportsJS 1.0|index]]
+# [[SportsJS 1.0|Home]]
 
 [[SportsEvent]]
 
