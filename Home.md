@@ -10,7 +10,7 @@ It is designed to be easy to understand and implement, and to cover a wide varie
 
 # Structure
 
-All SportsJS instances are valid JSON objects. The top-level objects contained in a SportsJS instance must be one or more of the following:
+All SportsJS instances are valid JSON objects. The top-level objects contained in a SportsJS instance must be any of the following properties:
 
 * **[sportsMetadata](sportsMetadata)** - metadata describing the content in the rest of the SportsJS document, such as publishing advice, publish dates and times, languages used, and references to external controlled vocabularies used in the document.
 * **[sportsEvents](sportsEvents)** - a set of sports events, which will each be represented with a [sportsEvent](sportsEvent) object.
